@@ -3,7 +3,7 @@
 	"name": "@turystack/product-discovery",
 	"description": "Product discovery skill — before a feature is documented or built, it finds the problem and its cause, questions the solution that was asked for, brings up the edge cases that usually appear only while coding, and suggests how the experience starts. Installed into .claude/skills and/or .codex/skills via the turystack CLI.",
 	"private": false,
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"packageManager": "pnpm@10.12.3",
 	"sideEffects": false,
 	"publishConfig": {
