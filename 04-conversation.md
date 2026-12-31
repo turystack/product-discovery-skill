@@ -137,7 +137,7 @@ the record of the discovery: every medium or large task names it in `discovery`,
 with the reach found above in `size` (`turystack-harness` › `BRD-12`).
 
 **In the conversation**, before moving on. In *only talk* the same lines open the
-one message, with the test cases and the deliveries (`turystack-harness` › `HRN-57`),
+one message, with the test cases and the scope (`turystack-harness` › `HRN-57`),
 and the last question is the one there:
 
 ```markdown
