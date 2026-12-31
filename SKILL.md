@@ -33,7 +33,7 @@ the person cannot answer, or whose answer changes nothing.
 | 3 | Problem | who hurts, why it happens, what they do today, what will be different | `01-problem.md` |
 | 4 | Challenge | proposes the smaller or the other way, once, with the reason | `01-problem.md` |
 | 5 | Edges | walks the twelve probes and keeps only what changes a rule | `02-edge-cases.md` |
-| 6 | Experience | suggests the flow and the pattern the screens start from | `03-experience.md` |
+| 6 | Experience | when there is a new screen, suggests the flow and the pattern it starts from | `03-experience.md` |
 | 7 | Hand over | writes the decisions in the docs and says what is still a guess | `04-conversation.md` |
 
 Steps 3 to 6 share the rounds; they are not four interviews. An answer in step 5
@@ -44,7 +44,8 @@ that breaks step 3 goes back to step 3.
 1. Can you say the problem in one sentence with no feature in it? (`DSC-1`)
 2. Is the cause something the person saw, or marked as a guess? (`DSC-2`, `DSC-4`)
 3. Did you say it when the request does not reach the cause? (`DSC-3`)
-4. Was each of the twelve probes answered, asked or ruled out? (`DSC-6`)
+4. Was each of the twelve probes, and each pair true at once, answered, asked or
+   ruled out, and was each scene proved in the code? (`DSC-6`, `DSC-8`)
 5. Is the person's answer, not yours, behind every rule? (`DSC-12`)
 6. Is every decision on its docs page, with its id? (`DSC-13`)
 7. Does every question and every finding carry your recommendation, with its

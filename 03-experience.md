@@ -5,6 +5,9 @@ hurry or calmly, on the phone or at a desk, alone or in a queue. This section
 turns that into a suggestion — the flow and the pattern — before anyone draws.
 `turystack-ux-pattern` composes the screen from there.
 
+With nothing new on a screen — a field, a rule, a defect, a routine — this section is
+skipped, and the conversation says so in a line.
+
 **Rules defined here:** `DSC-9` · `DSC-10` — the law is the *Invariants* table
 below.
 
@@ -12,7 +15,7 @@ below.
 
 | ID | Law | Class | Gate |
 |---|---|---|---|
-| DSC-9 | The experience is suggested from the use — who, where, how often, what a mistake costs — with a reason that names it. What the product already does for the same job is the first option; a different way says what it gains. | constitutional | `manual` |
+| DSC-9 | When the request brings a new screen or a new flow, the experience is suggested from the use — who, where, how often, what a mistake costs — with a reason that names it. What the product already does for the same job is the first option; a different way says what it gains. | constitutional | `manual` |
 | DSC-10 | The suggestion is a flow and a pattern, never a composition: which type of screen, in which order, what is decided on each. Components, position, text and states belong to `turystack-ux-pattern`, and neither is written into the docs. | constitutional | `manual` |
 
 ## From the use to the pattern

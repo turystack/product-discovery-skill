@@ -11,9 +11,9 @@ below.
 
 | ID | Law | Class | Gate |
 |---|---|---|---|
-| DSC-6 | Every probe is walked over every action and state of the feature, and ends as answered by a source, asked, or not applicable. One never thought about is not "not applicable". | constitutional | `manual` |
-| DSC-7 | A case reaches the person only when its answer changes a rule, money, someone's data or what they see. The rest follows the standard of the skill that owns it, said in one line. | constitutional | `manual` |
-| DSC-8 | A case is told as a scene, with who, when and a value, never as a category. Decided, it becomes a rule and a criterion. | constitutional | `manual` |
+| DSC-6 | Every probe is walked over every action and state of the feature, and ends as answered by a source, asked, or not applicable. One never thought about is not "not applicable". Two probes true at once are a case of their own, and it is kept too. | constitutional | `manual` |
+| DSC-7 | A case reaches the person only when its answer changes a rule, money, someone's data or what they see, and only once: what they already approved is cited by its id. The rest follows the standard of the skill that owns it, said in one line. | constitutional | `manual` |
+| DSC-8 | A case is told as a scene, with who, when and a value, never as a category, and only one the code proves can happen: the screen exists, and the app in it is available to who would use it. Decided, it becomes a rule and a criterion. | constitutional | `manual` |
 
 ## The twelve probes
 
@@ -34,7 +34,8 @@ below.
 
 The last column is where to start, never the answer: fit it to this product and say
 why (`DSC-15`). In regret, changed halfway, money, what already exists and
-contradiction, the person always decides, with the recommendation in hand.
+contradiction, the person decides, with the recommendation in hand — unless they
+already did.
 
 Our own database, queue or server being down is not a case of the product, and is
 never asked (`turystack-architecture-pattern` › `ARC-RES-9`).
@@ -47,6 +48,9 @@ never asked (`turystack-architecture-pattern` › `ARC-RES-9`).
    probe: *answered by* an id, *asked*, or *not applicable because…*. Twelve lines
    before the first message; a missing line is a probe that was skipped. Look in
    the docs first: a similar feature already answered half.
+   Then cross the probes with each other, one more line per pair that can be true
+   at once: *4 × 7, cancels after paying half*; *5 × 11, the price changes on a
+   booking from before the rule*. Each half answered does not answer the pair.
 3. Keep what changes a rule, each with what you would do and why. Order by
    damage: money and data, then what cannot be undone, then what happens every
    day, then the rare.
@@ -68,6 +72,12 @@ never asked (`turystack-architecture-pattern` › `ARC-RES-9`).
 
 The second form has an answer in one word, and it is already the criterion.
 
+**The scene is proved before it is asked.** Open the code: is there a screen where
+Ana confirms, does the app the scene names exist for her, is the state reachable?
+The file goes after the question, in parentheses (`apps/customer/src/routes/…`).
+A scene that cannot happen today is not a question; when the request itself
+brings the screen, say so instead of the file.
+
 ## The cases of this product
 
 A probe that found something here will find it again. When a decided case holds
@@ -84,4 +94,6 @@ instead of asking.
 - Choosing a refund, a deadline or a limit alone because it "looks usual"
   (`DSC-7`): in money and regret the
   recommendation is said, and the person answers.
+- Asking about a screen or an app nobody opened in the code (`DSC-8`).
+- Bringing back as a question what the person approved (`DSC-7`).
 - Asking about a case so rare or so harmless that either answer is fine.
